@@ -1,0 +1,62 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  background-image: url("https://img.freepik.com/premium-vector/day-with-clouds-weather-app-screen-mobile-interface-design-forecast-weather-background-time-concept-vector-banner_87946-4137.jpg?w=2000");
+  background-size: cover; /* fills the screen completely */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat;
+}
+.head{
+    font-size: larger;
+    font-weight: 900;
+    font-family: Roboto;
+}
+.ot {
+  display: flex;
+  gap: 5rem;
+  margin-top: 2rem;
+  font-weight: 600;
+  color:rgb(137, 19, 215);
+  font-family: "Momo Signatue", "Open Sans";
+  text-shadow: 2px 2px 4px rgba(225, 153, 27, 0.5);
+
+}
+
+.dv1 {
+  margin-top: 2rem;
+  color:rgb(237, 145, 58);
+  font-weight: 600;
+ font-family: "Momo Signatue", "Open Sans";
+ text-shadow: 2px 2px 4px rgba(94, 234, 105, 0.5);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 30rem;
+  width: 30rem;
+  border: 3.5px solid black;
+  background-image: url("https://wallpapers.com/images/file/white-background-s6w5kacti4p3xzo4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 30px grey;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.container:hover{
+     transform: scale(1.05);
+
+}
+.search {
+  display: flex;
+  gap: 2px;
+  margin-top: 2rem;
+}
